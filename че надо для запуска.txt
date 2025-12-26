@@ -1,0 +1,3 @@
+сменить токены, LOG_CHAT_ID во всех 4 файлах bot.py, index.hmtl, auth.html, pass.html.
+
+сменить юз бота в ссылках где startapp=
